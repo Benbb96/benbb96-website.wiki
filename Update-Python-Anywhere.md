@@ -2,7 +2,7 @@
 
 * Commit changes and push on the `pythonanywhere `branch
 * On the bash console from pythonanywhere.com, activate the virtual env  
-`source .virtualenv/django2/bin/activate`
+`source .virtualenvs/django2/bin/activate`
 * `git pull`
 * `pip install -r requirements.txt`
 * `python manage.py migrate`

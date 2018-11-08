@@ -1,7 +1,7 @@
 # How to update?
 
 * Commit changes and push on the `pythonanywhere `branch
-* On the bash console from pythonanywhere.com, activate the virtual env  
+* On the bash console from [pythonanywhere.com](https://www.pythonanywhere.com/user/benbb96/), activate the virtual env  
 `source .virtualenvs/django2/bin/activate`
 * `cd benbb96`
 * `git pull`

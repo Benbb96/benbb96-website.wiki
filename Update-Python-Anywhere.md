@@ -5,7 +5,7 @@
 `source .virtualenvs/django2/bin/activate`
 * `cd benbb96`
 * `git pull`
-* `pip install -r requirements.txt`
+* `pip install -r requirements/prod.txt`
 * `python manage.py migrate`
 * `python manage.py collectstatic --noinput`
 * Reload the site from the web interface of pythonanywhere

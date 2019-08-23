@@ -8,4 +8,5 @@
 * `pip install -r requirements/prod.txt`
 * `python manage.py migrate`
 * `python manage.py collectstatic --noinput`
+* Update the `secrets.json` if secret settings has been added or updated
 * Reload the site from the web interface of pythonanywhere

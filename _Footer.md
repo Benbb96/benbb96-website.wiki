@@ -1,1 +1,2 @@
-[View Site](http://benbb96.pythonanywhere.com/)
+- [http://benbb96.pythonanywhere.com/](http://benbb96.pythonanywhere.com/)
+- [https://www.pythonanywhere.com/user/benbb96/](https://www.pythonanywhere.com/user/benbb96/)

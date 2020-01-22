@@ -2,7 +2,7 @@
 
 * Commit changes (prefer **squashing**) and push onto the `master` branch
 * On the bash console from [pythonanywhere.com](https://www.pythonanywhere.com/user/benbb96/), activate the virtual env  
-`source .virtualenvs/django2/bin/activate`
+`workon benbb96`
 * `cd benbb96`
 * `git pull`
 * `pip install -r requirements/prod.txt`
